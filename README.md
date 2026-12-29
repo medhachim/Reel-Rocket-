@@ -19,9 +19,9 @@ No timeline to fight. No templates everyone already used.
 
 <br>
 
-<video src="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4" poster="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.jpg" controls muted playsinline width="900"></video>
+[![ReelRocket builds a reel](media/shows/live.gif)](https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4)
 
-<sub>The real app, start to finish. ▶ <a href="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4">Open the video</a> if it does not play here.</sub>
+<sub>The real app, start to finish (silent preview). ▶ <a href="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4">Open the video with sound</a>.</sub>
 
 </div>
 
