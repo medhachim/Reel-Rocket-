@@ -19,9 +19,9 @@ No timeline to fight. No templates everyone already used.
 
 <br>
 
-[![Watch ReelRocket build a reel](media/shows/live.jpg)](media/shows/live.mp4)
+<video src="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4" poster="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.jpg" controls muted playsinline width="900"></video>
 
-<sub>▶ <a href="media/shows/live.mp4">Watch it build a reel</a> — the real app, start to finish.</sub>
+<sub>The real app, start to finish. ▶ <a href="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4">Open the video</a> if it does not play here.</sub>
 
 </div>
 
