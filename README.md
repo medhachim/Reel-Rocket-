@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/public/logo.svg" width="96" height="96" alt="ReelRocket">
+<img src="media/logo.svg" width="96" height="96" alt="ReelRocket">
 
 # ReelRocket
 
@@ -19,9 +19,9 @@ No timeline to fight. No templates everyone already used.
 
 <br>
 
-[![Watch ReelRocket build a reel](app/public/shows/live.jpg)](app/public/shows/live.mp4)
+[![Watch ReelRocket build a reel](media/shows/live.jpg)](media/shows/live.mp4)
 
-<sub>▶ <a href="app/public/shows/live.mp4">Watch it build a reel</a> — the real app, start to finish.</sub>
+<sub>▶ <a href="media/shows/live.mp4">Watch it build a reel</a> — the real app, start to finish.</sub>
 
 </div>
 
@@ -48,7 +48,7 @@ Choose a **style**, a **way of drawing**, and how the pictures appear. Everythin
 
 | Story | Cut-out | Mix |
 |:---:|:---:|:---:|
-| <img src="app/public/shows/story.jpg" width="240"> | <img src="app/public/shows/cut.jpg" width="240"> | <img src="app/public/shows/mix.jpg" width="240"> |
+| <img src="media/shows/story.jpg" width="240"> | <img src="media/shows/cut.jpg" width="240"> | <img src="media/shows/mix.jpg" width="240"> |
 | A full scene fills the screen | Only the thing you said | Both, taking turns |
 
 </div>
@@ -63,11 +63,11 @@ The same reel fits every style — switch the look, keep the words.
 
 | | | |
 |:---:|:---:|:---:|
-| [<img src="app/public/styles/cinematic.jpg" width="230">](app/public/styles/cinematic.mp4) | [<img src="app/public/styles/explainer.jpg" width="230">](app/public/styles/explainer.mp4) | [<img src="app/public/styles/pop.jpg" width="230">](app/public/styles/pop.mp4) |
+| [<img src="media/styles/cinematic.jpg" width="230">](media/styles/cinematic.mp4) | [<img src="media/styles/explainer.jpg" width="230">](media/styles/explainer.mp4) | [<img src="media/styles/pop.jpg" width="230">](media/styles/pop.mp4) |
 | **Cinematic** | **Explainer** | **Pop** |
-| [<img src="app/public/styles/kinetic.jpg" width="230">](app/public/styles/kinetic.mp4) | [<img src="app/public/styles/poster.jpg" width="230">](app/public/styles/poster.mp4) | [<img src="app/public/styles/collage.jpg" width="230">](app/public/styles/collage.mp4) |
+| [<img src="media/styles/kinetic.jpg" width="230">](media/styles/kinetic.mp4) | [<img src="media/styles/poster.jpg" width="230">](media/styles/poster.mp4) | [<img src="media/styles/collage.jpg" width="230">](media/styles/collage.mp4) |
 | **Kinetic** | **Poster** | **Collage** |
-| [<img src="app/public/styles/whiteboard.jpg" width="230">](app/public/styles/whiteboard.mp4) | [<img src="app/public/styles/captionnews.jpg" width="230">](app/public/styles/captionnews.mp4) | [<img src="app/public/styles/product.jpg" width="230">](app/public/styles/product.mp4) |
+| [<img src="media/styles/whiteboard.jpg" width="230">](media/styles/whiteboard.mp4) | [<img src="media/styles/captionnews.jpg" width="230">](media/styles/captionnews.mp4) | [<img src="media/styles/product.jpg" width="230">](media/styles/product.mp4) |
 | **Whiteboard** | **Caption News** | **Product** |
 
 <sub>…and 34 more. Click any preview to watch it move.</sub>
@@ -82,8 +82,8 @@ Every style can be drawn by a different hand — from clean flat shapes to chalk
 
 <div align="center">
 
-<img src="app/public/draws/flat.jpg" width="150"> <img src="app/public/draws/ink.jpg" width="150"> <img src="app/public/draws/chalk.jpg" width="150"> <img src="app/public/draws/fable.jpg" width="150">
-<img src="app/public/draws/stick.jpg" width="150"> <img src="app/public/draws/night.jpg" width="150"> <img src="app/public/draws/rise.jpg" width="150"> <img src="app/public/draws/live.jpg" width="150">
+<img src="media/draws/flat.jpg" width="150"> <img src="media/draws/ink.jpg" width="150"> <img src="media/draws/chalk.jpg" width="150"> <img src="media/draws/fable.jpg" width="150">
+<img src="media/draws/stick.jpg" width="150"> <img src="media/draws/night.jpg" width="150"> <img src="media/draws/rise.jpg" width="150"> <img src="media/draws/live.jpg" width="150">
 
 </div>
 

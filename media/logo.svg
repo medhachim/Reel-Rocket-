@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<!-- ReelRocket: the rocket leaves its frame, its window is a play button and its fire is lines of caption -->
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF2F9E"/><stop offset=".55" stop-color="#B013DD"/><stop offset="1" stop-color="#4A0AD0"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset=".5" stop-color="#fff"/><stop offset=".5" stop-color="#F1D3FF"/></linearGradient>
+<clipPath id="t"><rect x="2" y="10" width="52" height="52" rx="16"/></clipPath>
+</defs>
+<style>.f path{transform-origin:0 13px;animation:f .5s ease-in-out infinite alternate}.f path:nth-child(2){animation-delay:-.2s}.f path:nth-child(3){animation-delay:-.37s}.r{animation:r 2.4s ease-in-out infinite alternate}@keyframes f{from{transform:scaleY(.72)}to{transform:scaleY(1.08)}}@keyframes r{from{transform:translate(-1px,1px)}to{transform:translate(1px,-1px)}}@media(prefers-reduced-motion:reduce){.f path,.r{animation:none}}</style>
+<rect x="2" y="10" width="52" height="52" rx="16" fill="url(#g)"/>
+<g clip-path="url(#t)"><circle cx="50" cy="14" r="34" fill="#fff" opacity=".1"/><circle cx="50" cy="14" r="22" fill="#fff" opacity=".12"/></g>
+<g class="r"><g transform="translate(37 27) rotate(45)">
+<g class="f" fill="none" stroke-width="4.6" stroke-linecap="round"><path d="M-7 17v7" stroke="#FFB02E"/><path d="M0 17v17" stroke="#FFE04A"/><path d="M7 17v11" stroke="#FFB02E"/></g>
+<path d="M-9-3-18 8v9l10-5M9-3 18 8v9L8 12" fill="#FF9AD2" stroke="#210338" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M0-30C10-21 13-7 9 13H-9C-13-7-10-21 0-30z" fill="url(#b)" stroke="#210338" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M-3.600-10.500v11.500L6-4.750z" transform="rotate(-45 0 -5)" fill="#C414D6" stroke="#C414D6" stroke-width="2" stroke-linejoin="round"/>
+</g></g></svg>
