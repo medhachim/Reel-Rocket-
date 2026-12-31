@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/public/logo.svg" width="96" height="96" alt="ReelRocket">
+<img src="media/logo.svg" width="96" height="96" alt="ReelRocket">
 
 # ReelRocket
 
@@ -13,17 +13,17 @@ No timeline to fight. No templates everyone already used.
 
 <br>
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-7b2ff7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/medhachim/reelrocket/releases/latest)
-[![Download for Mac (Apple)](https://img.shields.io/badge/Download-Mac%20Apple%20chip-e3167f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/reelrocket/releases/latest)
-[![Download for Mac (Intel)](https://img.shields.io/badge/Download-Mac%20Intel-a412d6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/reelrocket/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-7b2ff7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/medhachim/Reel-Rocket-/releases/latest)
+[![Download for Mac (Apple)](https://img.shields.io/badge/Download-Mac%20Apple%20chip-e3167f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/Reel-Rocket-/releases/latest)
+[![Download for Mac (Intel)](https://img.shields.io/badge/Download-Mac%20Intel-a412d6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/Reel-Rocket-/releases/latest)
 
 <sub>Windows 10/11 · macOS 14+ (Apple silicon & Intel)</sub>
 
 <br>
 
-[<img src="docs/readme/live.webp" width="900" alt="ReelRocket builds a reel">](app/public/shows/live.mp4)
+[<img src="media/shows/live.webp" width="900" alt="ReelRocket builds a reel">](media/shows/live.mp4)
 
-<sub>▶ <a href="app/public/shows/live.mp4">Watch it build a reel</a> — the real app, start to finish.</sub>
+<sub>▶ <a href="media/shows/live.mp4">Watch it build a reel</a> — the real app, start to finish.</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ Choose a **style**, a **way of drawing**, and how the pictures appear. Everythin
 
 | Story | Cut-out | Mix |
 |:---:|:---:|:---:|
-| <img src="docs/readme/show-story.webp" width="240"> | <img src="docs/readme/show-cut.webp" width="240"> | <img src="docs/readme/show-mix.webp" width="240"> |
+| <img src="media/shows/show-story.webp" width="240"> | <img src="media/shows/show-cut.webp" width="240"> | <img src="media/shows/show-mix.webp" width="240"> |
 | A full scene fills the screen | Only the thing you said | Both, taking turns |
 
 </div>
@@ -65,11 +65,11 @@ The same reel fits every style — switch the look, keep the words.
 
 | | | |
 |:---:|:---:|:---:|
-| [<img src="docs/readme/style-cinematic.webp" width="230">](app/public/styles/cinematic.mp4) | [<img src="docs/readme/style-explainer.webp" width="230">](app/public/styles/explainer.mp4) | [<img src="docs/readme/style-pop.webp" width="230">](app/public/styles/pop.mp4) |
+| [<img src="media/styles/style-cinematic.webp" width="230">](media/styles/cinematic.mp4) | [<img src="media/styles/style-explainer.webp" width="230">](media/styles/explainer.mp4) | [<img src="media/styles/style-pop.webp" width="230">](media/styles/pop.mp4) |
 | **Cinematic** | **Explainer** | **Pop** |
-| [<img src="docs/readme/style-kinetic.webp" width="230">](app/public/styles/kinetic.mp4) | [<img src="docs/readme/style-poster.webp" width="230">](app/public/styles/poster.mp4) | [<img src="docs/readme/style-collage.webp" width="230">](app/public/styles/collage.mp4) |
+| [<img src="media/styles/style-kinetic.webp" width="230">](media/styles/kinetic.mp4) | [<img src="media/styles/style-poster.webp" width="230">](media/styles/poster.mp4) | [<img src="media/styles/style-collage.webp" width="230">](media/styles/collage.mp4) |
 | **Kinetic** | **Poster** | **Collage** |
-| [<img src="docs/readme/style-whiteboard.webp" width="230">](app/public/styles/whiteboard.mp4) | [<img src="docs/readme/style-captionnews.webp" width="230">](app/public/styles/captionnews.mp4) | [<img src="docs/readme/style-product.webp" width="230">](app/public/styles/product.mp4) |
+| [<img src="media/styles/style-whiteboard.webp" width="230">](media/styles/whiteboard.mp4) | [<img src="media/styles/style-captionnews.webp" width="230">](media/styles/captionnews.mp4) | [<img src="media/styles/style-product.webp" width="230">](media/styles/product.mp4) |
 | **Whiteboard** | **Caption News** | **Product** |
 
 <sub>…and 34 more, all inside the app.</sub>
@@ -84,9 +84,9 @@ Every style can be drawn by a different hand — from clean flat shapes to chalk
 
 <div align="center">
 
-<img src="docs/readme/draw-simple.webp" width="150" alt="Simple" title="Simple"> <img src="docs/readme/draw-scenes.webp" width="150" alt="Full scenes" title="Full scenes"> <img src="docs/readme/draw-stick.webp" width="150" alt="Stick-Figure History" title="Stick-Figure History"> <img src="docs/readme/draw-chalk.webp" width="150" alt="Chalkboard History" title="Chalkboard History"> <img src="docs/readme/draw-ink.webp" width="150" alt="Minimal Ink" title="Minimal Ink">
-<img src="docs/readme/draw-lever.webp" width="150" alt="80/20 Lever" title="80/20 Lever"> <img src="docs/readme/draw-rise.webp" width="150" alt="Rise &amp; Fall" title="Rise &amp; Fall"> <img src="docs/readme/draw-flat.webp" width="150" alt="Bold Flat Infographic" title="Bold Flat Infographic"> <img src="docs/readme/draw-fable.webp" width="150" alt="Creature Fable" title="Creature Fable"> <img src="docs/readme/draw-night.webp" width="150" alt="Black &amp; Crimson Essay" title="Black &amp; Crimson Essay">
-<img src="docs/readme/draw-campaign.webp" width="150" alt="Epic History Campaign" title="Epic History Campaign"> <img src="docs/readme/draw-domino.webp" width="150" alt="Domino Chain 3D" title="Domino Chain 3D"> <img src="docs/readme/draw-turntable.webp" width="150" alt="Ship Turntable 3D" title="Ship Turntable 3D"> <img src="app/public/draws/live.jpg" width="150" alt="Live Library" title="Live Library">
+<img src="media/draws/draw-simple.webp" width="150" alt="Simple" title="Simple"> <img src="media/draws/draw-scenes.webp" width="150" alt="Full scenes" title="Full scenes"> <img src="media/draws/draw-stick.webp" width="150" alt="Stick-Figure History" title="Stick-Figure History"> <img src="media/draws/draw-chalk.webp" width="150" alt="Chalkboard History" title="Chalkboard History"> <img src="media/draws/draw-ink.webp" width="150" alt="Minimal Ink" title="Minimal Ink">
+<img src="media/draws/draw-lever.webp" width="150" alt="80/20 Lever" title="80/20 Lever"> <img src="media/draws/draw-rise.webp" width="150" alt="Rise &amp; Fall" title="Rise &amp; Fall"> <img src="media/draws/draw-flat.webp" width="150" alt="Bold Flat Infographic" title="Bold Flat Infographic"> <img src="media/draws/draw-fable.webp" width="150" alt="Creature Fable" title="Creature Fable"> <img src="media/draws/draw-night.webp" width="150" alt="Black &amp; Crimson Essay" title="Black &amp; Crimson Essay">
+<img src="media/draws/draw-campaign.webp" width="150" alt="Epic History Campaign" title="Epic History Campaign"> <img src="media/draws/draw-domino.webp" width="150" alt="Domino Chain 3D" title="Domino Chain 3D"> <img src="media/draws/draw-turntable.webp" width="150" alt="Ship Turntable 3D" title="Ship Turntable 3D"> <img src="media/draws/live.jpg" width="150" alt="Live Library" title="Live Library">
 
 </div>
 
@@ -96,9 +96,9 @@ Every style can be drawn by a different hand — from clean flat shapes to chalk
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-7b2ff7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/medhachim/reelrocket/releases/latest)
-[![Download for Mac (Apple)](https://img.shields.io/badge/Download-Mac%20Apple%20chip-e3167f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/reelrocket/releases/latest)
-[![Download for Mac (Intel)](https://img.shields.io/badge/Download-Mac%20Intel-a412d6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/reelrocket/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-7b2ff7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/medhachim/Reel-Rocket-/releases/latest)
+[![Download for Mac (Apple)](https://img.shields.io/badge/Download-Mac%20Apple%20chip-e3167f?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/Reel-Rocket-/releases/latest)
+[![Download for Mac (Intel)](https://img.shields.io/badge/Download-Mac%20Intel-a412d6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/medhachim/Reel-Rocket-/releases/latest)
 
 **Windows 10/11 · macOS 14 or newer** — Apple silicon and Intel.
 
