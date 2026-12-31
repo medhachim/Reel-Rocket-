@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="media/logo.svg" width="96" height="96" alt="ReelRocket">
+<img src="app/public/logo.svg" width="96" height="96" alt="ReelRocket">
 
 # ReelRocket
 
@@ -8,6 +8,8 @@
 
 Captions, drawings, motion, sound and a look, put together for you.
 No timeline to fight. No templates everyone already used.
+
+[![Build By MedHachim](https://img.shields.io/badge/Build%20By-MedHachim-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/medhachim_/)
 
 <br>
 
@@ -19,9 +21,9 @@ No timeline to fight. No templates everyone already used.
 
 <br>
 
-[![ReelRocket builds a reel](media/shows/live.gif)](https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4)
+[<img src="docs/readme/live.webp" width="900" alt="ReelRocket builds a reel">](app/public/shows/live.mp4)
 
-<sub>The real app, start to finish (silent preview). ▶ <a href="https://raw.githubusercontent.com/medhachim/Reel-Rocket-/main/media/shows/live.mp4">Open the video with sound</a>.</sub>
+<sub>▶ <a href="app/public/shows/live.mp4">Watch it build a reel</a> — the real app, start to finish.</sub>
 
 </div>
 
@@ -48,7 +50,7 @@ Choose a **style**, a **way of drawing**, and how the pictures appear. Everythin
 
 | Story | Cut-out | Mix |
 |:---:|:---:|:---:|
-| <img src="media/shows/story.jpg" width="240"> | <img src="media/shows/cut.jpg" width="240"> | <img src="media/shows/mix.jpg" width="240"> |
+| <img src="docs/readme/show-story.webp" width="240"> | <img src="docs/readme/show-cut.webp" width="240"> | <img src="docs/readme/show-mix.webp" width="240"> |
 | A full scene fills the screen | Only the thing you said | Both, taking turns |
 
 </div>
@@ -63,14 +65,14 @@ The same reel fits every style — switch the look, keep the words.
 
 | | | |
 |:---:|:---:|:---:|
-| [<img src="media/styles/cinematic.jpg" width="230">](media/styles/cinematic.mp4) | [<img src="media/styles/explainer.jpg" width="230">](media/styles/explainer.mp4) | [<img src="media/styles/pop.jpg" width="230">](media/styles/pop.mp4) |
+| [<img src="docs/readme/style-cinematic.webp" width="230">](app/public/styles/cinematic.mp4) | [<img src="docs/readme/style-explainer.webp" width="230">](app/public/styles/explainer.mp4) | [<img src="docs/readme/style-pop.webp" width="230">](app/public/styles/pop.mp4) |
 | **Cinematic** | **Explainer** | **Pop** |
-| [<img src="media/styles/kinetic.jpg" width="230">](media/styles/kinetic.mp4) | [<img src="media/styles/poster.jpg" width="230">](media/styles/poster.mp4) | [<img src="media/styles/collage.jpg" width="230">](media/styles/collage.mp4) |
+| [<img src="docs/readme/style-kinetic.webp" width="230">](app/public/styles/kinetic.mp4) | [<img src="docs/readme/style-poster.webp" width="230">](app/public/styles/poster.mp4) | [<img src="docs/readme/style-collage.webp" width="230">](app/public/styles/collage.mp4) |
 | **Kinetic** | **Poster** | **Collage** |
-| [<img src="media/styles/whiteboard.jpg" width="230">](media/styles/whiteboard.mp4) | [<img src="media/styles/captionnews.jpg" width="230">](media/styles/captionnews.mp4) | [<img src="media/styles/product.jpg" width="230">](media/styles/product.mp4) |
+| [<img src="docs/readme/style-whiteboard.webp" width="230">](app/public/styles/whiteboard.mp4) | [<img src="docs/readme/style-captionnews.webp" width="230">](app/public/styles/captionnews.mp4) | [<img src="docs/readme/style-product.webp" width="230">](app/public/styles/product.mp4) |
 | **Whiteboard** | **Caption News** | **Product** |
 
-<sub>…and 34 more. Click any preview to watch it move.</sub>
+<sub>…and 34 more, all inside the app.</sub>
 
 </div>
 
@@ -82,8 +84,9 @@ Every style can be drawn by a different hand — from clean flat shapes to chalk
 
 <div align="center">
 
-<img src="media/draws/flat.jpg" width="150"> <img src="media/draws/ink.jpg" width="150"> <img src="media/draws/chalk.jpg" width="150"> <img src="media/draws/fable.jpg" width="150">
-<img src="media/draws/stick.jpg" width="150"> <img src="media/draws/night.jpg" width="150"> <img src="media/draws/rise.jpg" width="150"> <img src="media/draws/live.jpg" width="150">
+<img src="docs/readme/draw-simple.webp" width="150" alt="Simple" title="Simple"> <img src="docs/readme/draw-scenes.webp" width="150" alt="Full scenes" title="Full scenes"> <img src="docs/readme/draw-stick.webp" width="150" alt="Stick-Figure History" title="Stick-Figure History"> <img src="docs/readme/draw-chalk.webp" width="150" alt="Chalkboard History" title="Chalkboard History"> <img src="docs/readme/draw-ink.webp" width="150" alt="Minimal Ink" title="Minimal Ink">
+<img src="docs/readme/draw-lever.webp" width="150" alt="80/20 Lever" title="80/20 Lever"> <img src="docs/readme/draw-rise.webp" width="150" alt="Rise &amp; Fall" title="Rise &amp; Fall"> <img src="docs/readme/draw-flat.webp" width="150" alt="Bold Flat Infographic" title="Bold Flat Infographic"> <img src="docs/readme/draw-fable.webp" width="150" alt="Creature Fable" title="Creature Fable"> <img src="docs/readme/draw-night.webp" width="150" alt="Black &amp; Crimson Essay" title="Black &amp; Crimson Essay">
+<img src="docs/readme/draw-campaign.webp" width="150" alt="Epic History Campaign" title="Epic History Campaign"> <img src="docs/readme/draw-domino.webp" width="150" alt="Domino Chain 3D" title="Domino Chain 3D"> <img src="docs/readme/draw-turntable.webp" width="150" alt="Ship Turntable 3D" title="Ship Turntable 3D"> <img src="app/public/draws/live.jpg" width="150" alt="Live Library" title="Live Library">
 
 </div>
 
